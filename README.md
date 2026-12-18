@@ -113,6 +113,6 @@
 
 ---
 
-**作者** 林思翰 Hans Lin，AI 導演與開發者，AITerms.tw 開發者，Taiwan.md 主要貢獻者。[完整經歷](https://www.techhanlin.tw/about/)
+**作者** 林思翰 Hans Lin，AI 導演與開發者，AITerms.tw 開發者，Taiwan.md 貢獻者。[完整經歷](https://www.techhanlin.tw/about/)
 
 教學文章：[Hermes Agent 是什麼？教學、費用、本地模型硬體需求與 Ollama 指南](https://www.techhanlin.tw/hermes-agent-guide-vs-openclaw-security-local-model/)
